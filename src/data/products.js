@@ -1,0 +1,131 @@
+const products = [
+  {
+    id: 1,
+    name: "Adorable Belpak Pocket Tissue",
+    category: "Tissue - Pocket Tissue",
+    price: 55000,
+    image: "https://i.postimg.cc/v84VXHMc/pocket.jpg",
+    description: "Small, portable pocket-sized tissues for everyday use on the go.",
+  },
+  {
+    id: 2,
+    name: "Adorable Belpak Facial Tissue (Box)",
+    category: "Tissue - Facial Tissue",
+    price: 55000,
+    image: "https://i.postimg.cc/DZMbFRQV/fff.jpg",
+    // image: "https://i.postimg.cc/Wzxrmxtr/face.jpg",
+    description: "Soft box facial tissues for home, office and car use.",
+  },
+  {
+    id: 3,
+    name: "Adorable Belpak Jumbo Tissue",
+    category: "Tissue - Jumbo Tissue",
+    price: 45000,
+    image: "https://i.postimg.cc/X7p6pmw9/jumbo-removebg-preview.png",
+    description: "Large jumbo tissue rolls for heavy duty household and commercial use.",
+  },
+  {
+    id: 4,
+    name: "Adorable Belpak Classic Value",
+    category: "Tissue - Value Tissue",
+    price: 25000,
+    image: "https://i.postimg.cc/fRz2V9nW/25k.jpg",
+    description: "Affordable everyday tissue pack, good value for family use.",
+  },
+  {
+    id: 5,
+    name: "Adorable Belpak Napkin",
+    category: "Tissue - Napkin",
+    price: 21000,
+    image: "https://i.postimg.cc/X7zGCRtG/fun.jpg",
+    description: "Plain table napkins for dining, parties and events.",
+  },
+  {
+    id: 6,
+    name: "Adorable Belpak Love Napkin",
+    category: "Tissue - Printed Napkin",
+    price: 21000,
+    image: "https://i.postimg.cc/hPfhcChQ/funp.jpg",
+    description: "Love-themed printed napkins for celebrations and romantic occasions.",
+  },
+  {
+    id: 7,
+    name: "Adorable Belpak Fun Napkin",
+    category: "Tissue - Printed Napkin",
+    price: 21000,
+    image: "/productImg/fun-napkin.png",
+    description: "Fun colorful printed napkins for parties and kids events.",
+  },
+  {
+    id: 8,
+    name: "Adorable Belpak Perfumed Tissue Rose",
+    category: "Tissue - Perfumed Tissue",
+    price: 45000,
+    image: "/productImg/rose-tissue.png",
+    description: "Rose scented tissues with a fresh floral fragrance.",
+  },
+  {
+    id: 9,
+    name: "Adorable Belpak Perfumed Tissue Lavender",
+    category: "Tissue - Perfumed Tissue",
+    price: 45000,
+    image: "/productImg/lavender-tissue.png",
+    description: "Lavender scented tissues with a calm, relaxing fragrance.",
+  },
+  {
+    id: 10,
+    name: "Adorable Belpak Perfumed Tissue Lemon",
+    category: "Tissue - Perfumed Tissue",
+    price: 45000,
+    image: "/productImg/lemon-tissue.png",
+    description: "Lemon scented tissues with a fresh citrus fragrance.",
+  },
+  {
+    id: 11,
+    name: "Adorable Belpak Max Paper Towel",
+    category: "Paper Towel - Kitchen Towel",
+    price: 50000,
+    image: "/productImg/max-paper-towel.png",
+    description: "Absorbent multi-purpose paper towels for kitchen cleaning and spills.",
+  },
+   {
+    id: 12,
+    name: "Adorable Belpak Facial Tissue (Box)",
+    category: "Tissue - Facial Tissue",
+    price: 55000,
+    image: "https://i.postimg.cc/MZLrrTQh/ff-removebg-preview.png",
+    description: "Soft box facial tissues for home, office and car use.",
+  },
+  {
+    id: 13,
+    name: "Adorable Belpak Jumbo Tissue",
+    category: "Tissue - Jumbo Tissue",
+    price: 45000,
+    image: "https://i.postimg.cc/VkmTXhMQ/jj-removebg-preview.png",
+    description: "Large jumbo tissue rolls for heavy duty household and commercial use.",
+  },
+   {
+    id: 4,
+    name: "Adorable Belpak Classic Value",
+    category: "Tissue - Value Tissue",
+    price: 25000,
+    image: "https://i.postimg.cc/wBSQQtPF/l25-removebg-preview.png",
+    description: "Affordable everyday tissue pack, good value for family use.",
+  },
+  {
+    id: 4,
+    name: "Adorable Belpak Classic Value",
+    category: "Tissue - Value Tissue",
+    price: 25000,
+    image: "https://i.postimg.cc/hPfhcChQ/funp.jpg",
+    description: "Affordable everyday tissue pack, good value for family use.",
+  },
+];
+
+export default products;
+
+export const featuredProducts = products.slice(0, 4);
+
+
+
+
