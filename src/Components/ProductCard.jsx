@@ -57,9 +57,9 @@ function ProductCard({ product, index = 0 }) {
           {product.name}
         </h3>
 
-        <p className="mt-2 text-sm text-gray-500">
+        {/* <p className="mt-2 text-sm text-gray-500">
           {product.description}
-        </p>
+        </p> */}
 
         <p className="mt-4 font-bold text-gray-900">
           ₦{Number(product.price || 0).toLocaleString("en-NG")}

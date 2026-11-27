@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useFormik } from "formik";
 import * as Yup from "yup";
 
@@ -14,6 +14,7 @@ import { useQuote } from "../context/QuoteContext";
 import { supabase } from "../lib/supabase";
 
 function Quote() {
+  const navigate = useNavigate();
   const {
     quoteItems,
     updateQuantity,
@@ -288,13 +289,32 @@ function Quote() {
                     confirmed by Nahimex Ventures.
                   </p>
 
-                  <button
+                  {/* <button
                     type="button"
                     onClick={clearQuote}
                     className="mt-5 text-sm font-semibold text-red-600 hover:text-red-800"
                   >
                     Clear All Products
-                  </button>
+                  </button> */}
+
+                  <div className="mt-5 space-y-4">
+  <button
+    type="button"
+    onClick={clearQuote}
+    className="text-sm font-semibold text-red-600 hover:text-red-800"
+  >
+    Clear All Products
+  </button>
+
+  <button
+    type="button"
+    onClick={() => navigate("/checkout")}
+    disabled={quoteItems.length === 0}
+    className="w-full rounded-xl bg-blue-700 px-6 py-4 font-bold text-white transition duration-300 hover:bg-blue-800 disabled:cursor-not-allowed disabled:opacity-50"
+  >
+    Proceed to Checkout →
+  </button>
+</div>
                 </div>
               </div>
             )}

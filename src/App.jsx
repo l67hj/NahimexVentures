@@ -22,6 +22,8 @@ import AdminResetPassword from "./Components/AdminResetPassword";
 import AdminProducts from "./Components/AdminProducts";
 import AdminQuotations from "./Components/AdminQuotations";
 import AdminMessages from "./Components/AdminMessages";
+import Checkout from "./Components/Checkout";
+import PaymentVerification from "./Components/PaymentVerification";
 
 function App() {
   return (
@@ -38,6 +40,8 @@ function App() {
             <Route path="/quote" element={<Cart />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/checkout" element={<Checkout />} />
+            <Route path="/payment/verify" element={<PaymentVerification />}/>
 
             {/* Admin login */}
             <Route
